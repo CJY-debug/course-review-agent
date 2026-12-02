@@ -1,0 +1,34 @@
+# ===== 密钥与配置 =====
+.env
+.env.*
+!.env.example
+
+# ===== 大模型缓存文件夹 =====
+# HuggingFace / sentence-transformers 等下载的模型缓存
+.cache/
+.huggingface/
+models/
+model_cache/
+
+# 常见模型权重文件
+*.safetensors
+*.gguf
+*.onnx
+*.bin
+*.pth
+*.pt
+
+# ===== 本地向量库与上传文件 =====
+data/chroma/
+data/uploads/
+
+# ===== Python 缓存与虚拟环境 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+venv*/
+
+
+test_run.py
